@@ -7,7 +7,7 @@ For the first time setup,
 ```
 $ git clone git@github.com:iotexproject/iotex-core.git
 $ cd iotex-core
-$ git remote add fork git://github.com/<your_account>/iotex-core.git
+$ git remote add fork git@github.com:<your_account>/iotex-core.git
 ``` 
 
 Once you have the code repo properly setup, you could code, test and then commit a change locally. Then, push the change to your fork repo via the following command.
