@@ -6,7 +6,7 @@
 
 - Looking for troubleshooting your node, please visit http://support.iotex.io
 
-- Looking for contributing to the code? Please check out [Developers' Guide](Developers'-Guide)
+- Looking for contributing to the code? Please check out [IoTeX Contributor Guide](IoTeX-Contributor-Guide)
 
 - Apply for delegate? please check out https://support.iotex.io/hc/en-us/articles/360020607214-How-to-become-a-delegate-
 
