@@ -1,6 +1,6 @@
 ## Source Code Management
 
-The convention is to create a release branch based on master if we plan to release the code. The branch is named `rX.Y`, for example, `r0.7`, `r0.8` and `0.9`. The commands to run are the following:
+The convention is to create a release branch based on master if we plan to release the code. The branch is named `rX.Y`, for example, `r0.7`, `r0.8` and `r0.9`. The commands to run are the following:
 
 ```
 $ git fetch origin master
