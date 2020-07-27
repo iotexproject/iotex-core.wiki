@@ -59,3 +59,7 @@ Request to withdraw IOTX from a bucket. The bucket will be destroyed. Withdraw c
 ### Reassign
 
 Change the owner of the bucket to someone else. The current owner will lose the bucket. This can be done anytime except for "ready to withdraw".
+
+## Destroy a bucket
+
+After the IOTX of a bucket is withdrawn, the bucket is destroyed automatically.
