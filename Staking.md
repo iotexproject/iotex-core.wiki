@@ -19,7 +19,7 @@ Bucket information can be easily found by using `ioctl bc bucket $n`.
 
 A bucket has three possible status
 ```
-1. Ongoing (the bucket is actively staked)
+1. Staked (Display as Ongoing)
 2. Unstaking (user has submitted unstake request after stake duration is over)
 3. Ready to withdraw (3 days after unstaking, IOTX in the bucket can be withdrawn)
 ```
@@ -38,27 +38,46 @@ A bucket can be edited with the following actions
 
 ### Change Delegate 
 
-Change whom the bucket is staked for. Delegate for a bucket can be changed anytime except "ready to withdraw" status).
+Change whom the bucket is staked for. 
+#### Requirement
+Bucket status is staked
 
 ### Add Stake 
 
 Add new IOTX to the bucket. "Add Stake" for bucket with "Auto-Stake" is on.
+#### Requirement
+Bucket status is staked and auto-stake is on.
 
 ### Restake
 
-Change duration and Auto-Stake status. Duration can be increased. Restake can be done anytime even "ready to withdraw".
+Change duration and Auto-Stake status. Duration can only be increased. 
+
+#### Warning
+Restake a "unstaking" bucket will cause the bucket to be staked again.
 
 ### Unstake
 
-Request to unstake the IOTX from bucket. After 3 days, the bucket becomes "ready to withdraw. 
+Request to unstake the IOTX from bucket. After 3 days of unstaking start time, the bucket becomes "ready to withdraw. 
+
+#### Requirement
+Bucket status is staked. 
+Bucket status cannot be auto-staked.
 
 ### Withdraw
 
-Request to withdraw IOTX from a bucket. The bucket will be destroyed. Withdraw can be done after the bucket is unstaked for more than 3 days.
+Request to withdraw IOTX from a bucket. The bucket will be destroyed. 
+
+#### Requirement
+Bucket status should be in unstaking and unstaking start time + 3 days <= today.
 
 ### Reassign
 
-Change the owner of the bucket to someone else. The current owner will lose the bucket. This can be done anytime except for "ready to withdraw".
+Change the owner of the bucket to someone else. The current owner will lose the bucket. 
+
+#### Warning
+
+This action will change the owner of the bucket.
+Reassign can be done anytime.
 
 ## Destroy a bucket
 
