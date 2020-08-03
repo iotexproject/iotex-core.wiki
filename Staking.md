@@ -52,8 +52,8 @@ Bucket status is staked and auto-stake is on.
 
 Change duration and Auto-Stake status. Duration can only be increased. 
 
-#### Warning
-Restake a "unstaking" bucket will cause the bucket to be staked again.
+#### Requirement
+Bucket status is staked. 
 
 ### Unstake
 
@@ -61,7 +61,7 @@ Request to unstake the IOTX from bucket. After 3 days of unstaking start time, t
 
 #### Requirement
 Bucket status is staked. 
-Bucket status cannot be auto-staked.
+Bucket status is not auto-staked.
 
 ### Withdraw
 
