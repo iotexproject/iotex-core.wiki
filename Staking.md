@@ -20,8 +20,8 @@ Bucket information can be easily found by using `ioctl bc bucket $n`.
 A bucket has three possible status
 ```
 1. Staked (Display as Ongoing)
-2. Unstaking (user has submitted unstake request after stake duration is over)
-3. Ready to withdraw (3 days after unstaking, IOTX in the bucket can be withdrawn)
+2. Unstaked (user needs to submit unstake request after stake duration is over for it to succeed, i.e., block.Timestamp > bucket.StakeStartTime + bucket.StakedDuration. Upon success, bucket.UnstakeStartTime = block.Timestamp)
+3. Ready to withdraw (3 days after successful unstaking a bucket, IOTX in the bucket can be withdrawn, i.e., block.Timestamp > bucket.UnstakeStartTime + 3 days)
 ```
 
 Also, a bucket is Burndrop eligible if it meets
